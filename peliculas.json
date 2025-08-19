@@ -1,0 +1,412 @@
+{
+  "accion": [
+    {
+      "id": 1,
+      "titulo": "Mad Max: Fury Road",
+      "año": 2015,
+      "duración": "120 min",
+      "sinopsis": "En un mundo post-apocalíptico, Max se une a Furiosa para escapar de un tirano y cruzar el desierto en busca de libertad.",
+      "rating": 8.1,
+      "director": "George Miller",
+      "actores": "Tom Hardy, Charlize Theron, Nicholas Hoult"
+    },
+    {
+      "id": 2,
+      "titulo": "John Wick",
+      "año": 2014,
+      "duración": "101 min",
+      "sinopsis": "Un ex asesino a sueldo busca venganza después de que maten a su perro, último regalo de su esposa fallecida.",
+      "rating": 7.4,
+      "director": "Chad Stahelski",
+      "actores": "Keanu Reeves, Michael Nyqvist, Alfie Allen"
+    },
+    {
+      "id": 3,
+      "titulo": "Mission: Impossible - Fallout",
+      "año": 2018,
+      "duración": "147 min",
+      "sinopsis": "Ethan Hunt y su equipo deben detener una amenaza nuclear mientras persiguen a un terrorista internacional.",
+      "rating": 7.7,
+      "director": "Christopher McQuarrie",
+      "actores": "Tom Cruise, Henry Cavill, Ving Rhames"
+    },
+    {
+      "id": 4,
+      "titulo": "The Dark Knight",
+      "año": 2008,
+      "duración": "152 min",
+      "sinopsis": "Batman se enfrenta al caos creado por el Joker mientras lucha por mantener el orden en Gotham City.",
+      "rating": 9.0,
+      "director": "Christopher Nolan",
+      "actores": "Christian Bale, Heath Ledger, Aaron Eckhart"
+    },
+    {
+      "id": 5,
+      "titulo": "Die Hard",
+      "año": 1988,
+      "duración": "132 min",
+      "sinopsis": "Un policía de Nueva York lucha contra terroristas que han tomado un rascacielos durante una fiesta de Navidad.",
+      "rating": 8.2,
+      "director": "John McTiernan",
+      "actores": "Bruce Willis, Alan Rickman, Bonnie Bedelia"
+    },
+    {
+      "id": 6,
+      "titulo": "The Matrix",
+      "año": 1999,
+      "duración": "136 min",
+      "sinopsis": "Un programador descubre que la realidad es una simulación y se une a la rebelión para liberar a la humanidad.",
+      "rating": 8.7,
+      "director": "Lana Wachowski, Lilly Wachowski",
+      "actores": "Keanu Reeves, Laurence Fishburne, Carrie-Anne Moss"
+    },
+    {
+      "id": 7,
+      "titulo": "Gladiator",
+      "año": 2000,
+      "duración": "155 min",
+      "sinopsis": "Un general romano busca venganza contra el emperador que asesinó a su familia y lo convirtió en esclavo.",
+      "rating": 8.5,
+      "director": "Ridley Scott",
+      "actores": "Russell Crowe, Joaquin Phoenix, Connie Nielsen"
+    },
+    {
+      "id": 8,
+      "titulo": "Indiana Jones: Raiders of the Lost Ark",
+      "año": 1981,
+      "duración": "115 min",
+      "sinopsis": "El arqueólogo Indiana Jones busca el Arca de la Alianza antes de que los nazis la encuentren.",
+      "rating": 8.4,
+      "director": "Steven Spielberg",
+      "actores": "Harrison Ford, Karen Allen, Paul Freeman"
+    }
+  ],
+  "comedia": [
+    {
+      "id": 9,
+      "titulo": "The Grand Budapest Hotel",
+      "año": 2014,
+      "duración": "99 min",
+      "sinopsis": "Las aventuras de un conserje y su joven aprendiz en un hotel europeo entre las dos guerras mundiales.",
+      "rating": 8.1,
+      "director": "Wes Anderson",
+      "actores": "Ralph Fiennes, Tony Revolori, F. Murray Abraham"
+    },
+    {
+      "id": 10,
+      "titulo": "Superbad",
+      "año": 2007,
+      "duración": "113 min",
+      "sinopsis": "Dos adolescentes intentan conseguir alcohol para una fiesta y terminan en una noche llena de aventuras.",
+      "rating": 7.6,
+      "director": "Greg Mottola",
+      "actores": "Jonah Hill, Michael Cera, Christopher Mintz-Plasse"
+    },
+    {
+      "id": 11,
+      "titulo": "Bridesmaids",
+      "año": 2011,
+      "duración": "125 min",
+      "sinopsis": "Una dama de honor desempleada arruina la boda de su mejor amiga con sus intentos de ser la mejor.",
+      "rating": 6.8,
+      "director": "Paul Feig",
+      "actores": "Kristen Wiig, Maya Rudolph, Rose Byrne"
+    },
+    {
+      "id": 12,
+      "titulo": "The Hangover",
+      "año": 2009,
+      "duración": "100 min",
+      "sinopsis": "Tres amigos despiertan después de una despedida de soltero sin recordar nada y deben encontrar al novio.",
+      "rating": 7.7,
+      "director": "Todd Phillips",
+      "actores": "Bradley Cooper, Ed Helms, Zach Galifianakis"
+    },
+    {
+      "id": 13,
+      "titulo": "Shaun of the Dead",
+      "año": 2004,
+      "duración": "99 min",
+      "sinopsis": "Un hombre perezoso debe salvar a su madre y a su novia de un apocalipsis zombie.",
+      "rating": 7.9,
+      "director": "Edgar Wright",
+      "actores": "Simon Pegg, Nick Frost, Kate Ashfield"
+    },
+    {
+      "id": 14,
+      "titulo": "Groundhog Day",
+      "año": 1993,
+      "duración": "101 min",
+      "sinopsis": "Un meteorólogo se encuentra atrapado en el mismo día, repitiéndose una y otra vez.",
+      "rating": 8.0,
+      "director": "Harold Ramis",
+      "actores": "Bill Murray, Andie MacDowell, Chris Elliott"
+    },
+    {
+      "id": 15,
+      "titulo": "The Princess Bride",
+      "año": 1987,
+      "duración": "98 min",
+      "sinopsis": "Un joven granjero debe rescatar a su verdadero amor de un príncipe malvado.",
+      "rating": 8.0,
+      "director": "Rob Reiner",
+      "actores": "Cary Elwes, Robin Wright, Mandy Patinkin"
+    },
+    {
+      "id": 16,
+      "titulo": "Monty Python and the Holy Grail",
+      "año": 1975,
+      "duración": "91 min",
+      "sinopsis": "El rey Arturo y sus caballeros buscan el Santo Grial en una comedia absurda y surrealista.",
+      "rating": 8.2,
+      "director": "Terry Gilliam, Terry Jones",
+      "actores": "Graham Chapman, John Cleese, Eric Idle"
+    }
+  ],
+  "terror": [
+    {
+      "id": 17,
+      "titulo": "The Shining",
+      "año": 1980,
+      "duración": "146 min",
+      "sinopsis": "Un escritor y su familia se quedan en un hotel aislado donde ocurren eventos sobrenaturales.",
+      "rating": 8.4,
+      "director": "Stanley Kubrick",
+      "actores": "Jack Nicholson, Shelley Duvall, Danny Lloyd"
+    },
+    {
+      "id": 18,
+      "titulo": "A Nightmare on Elm Street",
+      "año": 1984,
+      "duración": "91 min",
+      "sinopsis": "Un asesino en serie muerto regresa para matar a los adolescentes en sus sueños.",
+      "rating": 7.4,
+      "director": "Wes Craven",
+      "actores": "Heather Langenkamp, Johnny Depp, Robert Englund"
+    },
+    {
+      "id": 19,
+      "titulo": "The Conjuring",
+      "año": 2013,
+      "duración": "112 min",
+      "sinopsis": "Investigadores paranormales ayudan a una familia a lidiar con una presencia demoníaca en su casa.",
+      "rating": 7.5,
+      "director": "James Wan",
+      "actores": "Vera Farmiga, Patrick Wilson, Lili Taylor"
+    },
+    {
+      "id": 20,
+      "titulo": "Hereditary",
+      "año": 2018,
+      "duración": "127 min",
+      "sinopsis": "Una familia se desmorona después de la muerte de su abuela, revelando secretos oscuros.",
+      "rating": 7.3,
+      "director": "Ari Aster",
+      "actores": "Toni Collette, Alex Wolff, Milly Shapiro"
+    },
+    {
+      "id": 21,
+      "titulo": "Get Out",
+      "año": 2017,
+      "duración": "104 min",
+      "sinopsis": "Un joven afroamericano visita a la familia de su novia blanca y descubre un secreto perturbador.",
+      "rating": 7.7,
+      "director": "Jordan Peele",
+      "actores": "Daniel Kaluuya, Allison Williams, Bradley Whitford"
+    },
+    {
+      "id": 22,
+      "titulo": "The Babadook",
+      "año": 2014,
+      "duración": "93 min",
+      "sinopsis": "Una madre viuda lucha contra un monstruo que aparece en un libro infantil.",
+      "rating": 6.8,
+      "director": "Jennifer Kent",
+      "actores": "Essie Davis, Noah Wiseman, Daniel Henshall"
+    },
+    {
+      "id": 23,
+      "titulo": "It Follows",
+      "año": 2014,
+      "duración": "100 min",
+      "sinopsis": "Una joven es perseguida por una entidad sobrenatural después de tener relaciones sexuales.",
+      "rating": 6.8,
+      "director": "David Robert Mitchell",
+      "actores": "Maika Monroe, Keir Gilchrist, Olivia Luccardi"
+    },
+    {
+      "id": 24,
+      "titulo": "The Witch",
+      "año": 2015,
+      "duración": "92 min",
+      "sinopsis": "Una familia puritana del siglo XVII se enfrenta a fuerzas sobrenaturales en el bosque.",
+      "rating": 7.0,
+      "director": "Robert Eggers",
+      "actores": "Anya Taylor-Joy, Ralph Ineson, Kate Dickie"
+    }
+  ],
+  "romance": [
+    {
+      "id": 25,
+      "titulo": "The Notebook",
+      "año": 2004,
+      "duración": "123 min",
+      "sinopsis": "Una historia de amor entre dos jóvenes de diferentes clases sociales en la década de 1940.",
+      "rating": 7.8,
+      "director": "Nick Cassavetes",
+      "actores": "Ryan Gosling, Rachel McAdams, James Garner"
+    },
+    {
+      "id": 26,
+      "titulo": "La La Land",
+      "año": 2016,
+      "duración": "128 min",
+      "sinopsis": "Un actor y una actriz se enamoran mientras persiguen sus sueños en Los Ángeles.",
+      "rating": 8.0,
+      "director": "Damien Chazelle",
+      "actores": "Ryan Gosling, Emma Stone, John Legend"
+    },
+    {
+      "id": 27,
+      "titulo": "Before Sunrise",
+      "año": 1995,
+      "duración": "101 min",
+      "sinopsis": "Dos jóvenes pasan una noche caminando y conversando por Viena, desarrollando una conexión especial.",
+      "rating": 8.1,
+      "director": "Richard Linklater",
+      "actores": "Ethan Hawke, Julie Delpy, Andrea Eckert"
+    },
+    {
+      "id": 28,
+      "titulo": "Eternal Sunshine of the Spotless Mind",
+      "año": 2004,
+      "duración": "108 min",
+      "sinopsis": "Un hombre decide borrar los recuerdos de su ex novia, pero descubre que no quiere olvidarla.",
+      "rating": 8.3,
+      "director": "Michel Gondry",
+      "actores": "Jim Carrey, Kate Winslet, Tom Wilkinson"
+    },
+    {
+      "id": 29,
+      "titulo": "500 Days of Summer",
+      "año": 2009,
+      "duración": "95 min",
+      "sinopsis": "Un hombre recuerda los 500 días de su relación con una mujer que no creía en el amor.",
+      "rating": 7.7,
+      "director": "Marc Webb",
+      "actores": "Joseph Gordon-Levitt, Zooey Deschanel, Geoffrey Arend"
+    },
+    {
+      "id": 30,
+      "titulo": "About Time",
+      "año": 2013,
+      "duración": "123 min",
+      "sinopsis": "Un joven descubre que puede viajar en el tiempo y usa este poder para encontrar el amor.",
+      "rating": 7.8,
+      "director": "Richard Curtis",
+      "actores": "Domhnall Gleeson, Rachel McAdams, Bill Nighy"
+    },
+    {
+      "id": 31,
+      "titulo": "The Fault in Our Stars",
+      "año": 2014,
+      "duración": "126 min",
+      "sinopsis": "Dos adolescentes con cáncer se enamoran y viven una historia de amor conmovedora.",
+      "rating": 7.7,
+      "director": "Josh Boone",
+      "actores": "Shailene Woodley, Ansel Elgort, Nat Wolff"
+    },
+    {
+      "id": 32,
+      "titulo": "Call Me by Your Name",
+      "año": 2017,
+      "duración": "132 min",
+      "sinopsis": "Un joven de 17 años se enamora de un estudiante de posgrado durante un verano en Italia.",
+      "rating": 7.9,
+      "director": "Luca Guadagnino",
+      "actores": "Timothée Chalamet, Armie Hammer, Michael Stuhlbarg"
+    }
+  ],
+  "ciencia_ficcion": [
+    {
+      "id": 33,
+      "titulo": "Interstellar",
+      "año": 2014,
+      "duración": "169 min",
+      "sinopsis": "Un equipo de exploradores viaja a través de un agujero de gusano en el espacio para salvar a la humanidad.",
+      "rating": 8.6,
+      "director": "Christopher Nolan",
+      "actores": "Matthew McConaughey, Anne Hathaway, Jessica Chastain"
+    },
+    {
+      "id": 34,
+      "titulo": "Blade Runner 2049",
+      "año": 2017,
+      "duración": "164 min",
+      "sinopsis": "Un joven blade runner descubre un secreto que podría cambiar el futuro de la humanidad.",
+      "rating": 8.0,
+      "director": "Denis Villeneuve",
+      "actores": "Ryan Gosling, Harrison Ford, Ana de Armas"
+    },
+    {
+      "id": 35,
+      "titulo": "Arrival",
+      "año": 2016,
+      "duración": "116 min",
+      "sinopsis": "Una lingüista es contratada para comunicarse con extraterrestres que han llegado a la Tierra.",
+      "rating": 7.9,
+      "director": "Denis Villeneuve",
+      "actores": "Amy Adams, Jeremy Renner, Forest Whitaker"
+    },
+    {
+      "id": 36,
+      "titulo": "Ex Machina",
+      "año": 2014,
+      "duración": "108 min",
+      "sinopsis": "Un programador es invitado a evaluar la inteligencia artificial de un robot humanoide.",
+      "rating": 7.7,
+      "director": "Alex Garland",
+      "actores": "Domhnall Gleeson, Alicia Vikander, Oscar Isaac"
+    },
+    {
+      "id": 37,
+      "titulo": "Her",
+      "año": 2013,
+      "duración": "126 min",
+      "sinopsis": "Un hombre solitario se enamora de un sistema operativo de inteligencia artificial.",
+      "rating": 8.0,
+      "director": "Spike Jonze",
+      "actores": "Joaquin Phoenix, Scarlett Johansson, Amy Adams"
+    },
+    {
+      "id": 38,
+      "titulo": "The Martian",
+      "año": 2015,
+      "duración": "144 min",
+      "sinopsis": "Un astronauta es abandonado en Marte y debe sobrevivir hasta que pueda ser rescatado.",
+      "rating": 8.0,
+      "director": "Ridley Scott",
+      "actores": "Matt Damon, Jessica Chastain, Kristen Wiig"
+    },
+    {
+      "id": 39,
+      "titulo": "Inception",
+      "año": 2010,
+      "duración": "148 min",
+      "sinopsis": "Un ladrón especializado en robar secretos corporativos es contratado para implantar una idea en la mente de alguien.",
+      "rating": 8.8,
+      "director": "Christopher Nolan",
+      "actores": "Leonardo DiCaprio, Joseph Gordon-Levitt, Ellen Page"
+    },
+    {
+      "id": 40,
+      "titulo": "Edge of Tomorrow",
+      "año": 2014,
+      "duración": "113 min",
+      "sinopsis": "Un soldado se encuentra atrapado en un bucle temporal durante una guerra contra alienígenas.",
+      "rating": 7.9,
+      "director": "Doug Liman",
+      "actores": "Tom Cruise, Emily Blunt, Bill Paxton"
+    }
+  ]
+}
